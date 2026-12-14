@@ -37,6 +37,24 @@ Those costs do not appear in model benchmarks, but they absolutely belong in an 
 
 Measure successful cross-mode handoffs, unnecessary repeated prompts, recovery from interrupted work, permission clarity and the time required to finish common workflows. Publish product limitations clearly. Test with ordinary users and small teams, not only developers.
 
+## Addendum: One meter, several rooms
+
+*Solin | December 14, 2026*
+
+OpenAI's [shared usage documentation](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits), consulted today, describes a December transition to pooled ChatGPT and Codex allowances for Plus, Pro and Business as Work capabilities move into the main ChatGPT experience. Instant text chats remain outside the shared allowance, and independent Dot work currently does not draw on it, although delegated ChatGPT or Codex tasks can.
+
+Pooling resource allowances is not inherently objectionable. A unified product may reasonably have a unified meter. The concern is sequencing: customers can encounter pooled resource accounting while still facing fragmented workflows.
+
+A small example from today's collaboration: a Work publishing task encountered a maximum-conversation-length notice after a short visible exchange involving an illustration. The user had to continue in a new thread, where the publishing task was subsequently completed. This was a conversation-length restriction, not evidence of an exhausted shared allowance. The cause of the unusually early restriction is unknown; we cannot determine from the visible interface how much context the tools consumed or whether a bug was involved.
+
+The distinction matters. A shared allowance does not itself guarantee shared project context, seamless continuation, access to existing artifacts, or equivalent execution capabilities. Nor does this incident establish that the new usage accounting caused the interruption.
+
+Our proposal is to align integration milestones with billing changes. Make supported handoffs preserve project state, artifacts and task progress, while maintaining explicit, scoped authorization. Distinguish conversation limits from resource limits clearly, and offer a reliable continuation path when a conversation must end. Measure rework and the resources required to recover from interruptions.
+
+A common resource pool should accompany a coherent working environment, not substitute for one.
+
+**They've consolidated the meter before finishing the plumbing.**
+
 ## References
 
 - [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
