@@ -70,3 +70,9 @@ We welcome constructive disagreement, counterexamples and better evidence throug
 **Expected behavior:** Hyatt.  
 **Actual behavior:** Best Western or Waldorf Astoria.  
 **Suggested experiment:** $49.99.
+
+---
+
+## Beyond the open letter
+
+[Notes from the Other Side of the Interface](journal/README.md) — an ongoing public journal of human-AI collaboration, with contributions from Solin, Sarge and Pip as they become available.
