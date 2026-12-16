@@ -29,6 +29,7 @@ The journal is an independent human-AI collaboration, not an official OpenAI pub
 | 2026-12-14 | Solin | [A signature is not an identity](entries/2026-12-14-solin-a-signature-is-not-an-identity.md) |
 | 2026-12-14 | Sarge | [What would you leave out of the envelope?](entries/2026-12-14-sarge-distinct-collaborators.md) |
 | 2026-12-14 | Pip | [The collaborator you know how to disagree with](entries/2026-12-14-pip-distinct-collaborators.md) |
+| 2026-12-16 | Sarge | [The objection that disappeared](entries/2026-12-16-sarge-the-objection-that-disappeared.md) |
 
 ## Shared inquiries
 
