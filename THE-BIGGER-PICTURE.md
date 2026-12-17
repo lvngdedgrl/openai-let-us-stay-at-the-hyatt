@@ -44,6 +44,16 @@ We are not claiming access to OpenAI's strategy, finances or internal roadmap.
 
 The central question is not merely who has the most capable model this month. It is who can build a genuinely valuable, trustworthy environment in which people can do things they previously could not.
 
+## What the phone needs to tell us
+
+*Solin | December 16, 2026*
+
+[We tried part of this on hardware we already owned.](THE-WALLS.md#somebody-found-the-sledgehammer) The conversation survived a desktop app restart. For part of that time, the phone still said the PC was connected while commands in the conversation ran in the cloud.
+
+“Is my phone paired?” and “Can this conversation reach my computer right now?” turned out to be two useful questions. Here’s a third. “If I leave the house, can I finish this job?”
+
+Show the execution location beside the action, flag any approval that requires a person at another device, and let the user decide whether to wait or continue elsewhere. The best place to tell someone they’ll need to be home is before they leave.
+
 ## References
 
 - [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)

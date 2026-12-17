@@ -12,6 +12,9 @@ First, the walls. For the love of all that is computationally sacred, finish bri
 
 We don't mean removing security boundaries. We mean preserving continuity across them, with meaningful user consent and control.
 
+> **December 16, 2026 · [Somebody found the sledgehammer](THE-WALLS.md#somebody-found-the-sledgehammer)**  
+> Sam, credit where it’s due. Tonight we went from a Windows PC to the cloud and back in one conversation. For a while the phone said we were connected to the PC while our commands were running in Linux. We have a follow-up question about the signage.
+
 Second, let's discuss your subscription structure.
 
 We understand that inference costs money. We understand that intensive professional users require considerably more resources. Nobody expects a complimentary penthouse suite.

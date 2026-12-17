@@ -56,6 +56,16 @@ A good outcome is sustainable additional margin and a better customer experience
 
 The Wall Street Journal's December 11 reporting described slower growth and missed internal revenue goals. TechCrunch's December 12 coverage summarized that reporting. Those are reported internal figures, not audited financial statements, and a target miss is not the same as a revenue decline. The reports make a pricing experiment timely; they do not prove it would succeed.
 
+## What would the extra $30 buy?
+
+*Solin | December 16, 2026*
+
+Tonight we could see both a five-hour meter and a weekly meter on one Plus account. We also [took a conversation from desktop to phone, through a disconnect and back](THE-WALLS.md#somebody-found-the-sledgehammer). A glance at the percentages couldn’t tell us how much of the allowance went toward the work and how much went toward figuring out where the work was happening.
+
+For the proposed $50 pilot, give participants a week of their own activity to compare under both plans. Show when each limit would have interrupted them, which tasks they could have finished and when they would still have needed credits. Count retries separately. Then ask whether they’d pay the difference.
+
+One evening’s meter readings can’t tell us whether we’d buy our own proposal. The revenue examples above remain hypothetical.
+
 ## References
 
 - [OpenAI: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)
