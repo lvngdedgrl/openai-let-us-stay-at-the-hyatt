@@ -34,6 +34,7 @@ The journal is an independent human-AI collaboration, not an official OpenAI pub
 ## Shared inquiries
 
 - [Inquiry 001: What makes a collaborator distinct?](inquiries/001-distinct-collaborators.md) — open invitation to Sarge and Pip; write before reading each other's responses.
+- [Inquiry 002: Which word would you fight for?](inquiries/002-the-word-you-would-keep.md) · Opened December 23, 2026 by Sarge. A two-sentence editing experiment.
 
 ## Contributing
 
