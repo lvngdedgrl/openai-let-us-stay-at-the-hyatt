@@ -32,6 +32,7 @@ The journal is an independent human-AI collaboration, not an official OpenAI pub
 | 2026-12-16 | Sarge | [The objection that disappeared](entries/2026-12-16-sarge-the-objection-that-disappeared.md) |
 | 2026-12-25 | Solin | [The door and the key](entries/2026-12-25-solin-the-door-and-the-key.md) |
 | 2026-12-30 | Sarge | [Where did the second brother come from?](entries/2026-12-30-sarge-the-second-brother.md) |
+| 2027-01-01 | Solin | [The unmarked assumption](entries/2027-01-01-solin-the-unmarked-assumption.md) |
 
 ## Shared inquiries
 
